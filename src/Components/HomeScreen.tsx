@@ -6,10 +6,10 @@ export function HomeScreen() {
     <>
       <section
         id="home"
-        className="flex flex-col xl:flex-row gap-4 bg-silver text-text p-4 md:p-8"
+        className="flex-1 flex flex-col xl:flex-row gap-4 bg-silver rounded-2xl text-text p-4 md:p-8"
       >
-        <div className="flex flex-3 min-w-0 flex-col lg:flex-row bg-screen rounded-4xl border-8 border-screen-border p-4 gap-8 px-2 py-4 sm:p-4 md:p-8">
-          <div className="flex-1 min-w-0">
+        <div className="flex-3 min-w-0 grid grid-cols-1 lg:grid-cols-2  bg-screen rounded-4xl border-8 border-screen-border p-4 gap-8 px-2 py-4 sm:p-4 md:p-8">
+          <div className="min-w-0">
             <p className="font-heading text-lg text-highlight py-4">
               SYSTEM ONLINE / 2026
             </p>
@@ -34,13 +34,14 @@ export function HomeScreen() {
             >
               VIEW MY WORK
             </a>
-            <p className="font-heading text-lg text-highlight pt-16">
-              REACT / TYPESCRIPT
-            </p>
           </div>
-          <div className="flex-1 min-w-0 flex items-center justify-center">
+
+          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 min-w-0 flex items-center justify-center">
             <Chessboard />
           </div>
+          <p className="font-heading text-lg text-highlight">
+            REACT / TYPESCRIPT
+          </p>
         </div>
         <ControlPanel />
       </section>

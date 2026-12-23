@@ -17,7 +17,7 @@ const keyCaps: Keycap[] = [
 ];
 export function Chessboard() {
   return (
-    <div className="grid grid-cols-8 justify-center w-full">
+    <div className="grid grid-cols-8 justify-center w-full max-w-md">
       {squares.map(function (square) {
         const foundKeycap = keyCaps.find(
           (keycap) => square === keycap.position

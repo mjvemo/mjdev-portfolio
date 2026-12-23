@@ -3,35 +3,35 @@ export function ControlPanel() {
   return (
     <div className="flex-1 flex flex-col min-w-0">
       <div className="py-4">
-        <div className="p-4 bg-screen rounded-sm text-lg font-heading text-highlight">
+        <div className="p-4 bg-screen rounded-sm text-lg xl:px-4 xl:py-7 font-heading text-highlight">
           READY<span>_</span>
         </div>
       </div>
       <nav className="grid grid-cols-2 xl:grid-cols-1 gap-4">
         <a
           href="#home"
-          className="bg-dark-olive rounded-sm p-3 text-sm xl:p-4 xl:text-lg font-heading text-text border border-screen  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-dark-olive rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-text border border-screen  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
         >
           01 HOME
         </a>
 
         <a
           href="#projects"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:p-4 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
         >
           02 PROJECTS
         </a>
 
         <a
           href="#about"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:p-4 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
         >
           03 ABOUT
         </a>
 
         <a
           href="#contact"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:p-4 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
         >
           04 CONTACT
         </a>
