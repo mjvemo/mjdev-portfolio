@@ -4,9 +4,14 @@
   --color-bg: #161817;
   --color-silver: #b6b5aa;
   --color-olive: #52624e;
+  --color-dark-olive: #565f4e;
   --color-highlight: #a2bd95;
   --color-screen: #101713;
+  --color-anchor-bg: #d9d5cb;
+  --color-vent-spot: #767a6b;
+  --color-screen-border: #707465;
   --color-text: #dedbd0;
+  --nav-focus: #101713;
   --font-heading: "Space Mono", monospace;
   --font-body: "Inter", sans-serif;
 }
