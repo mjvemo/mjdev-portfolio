@@ -10,28 +10,28 @@ export function ControlPanel() {
       <nav className="grid grid-cols-2 xl:grid-cols-1 gap-4">
         <a
           href="#home"
-          className="bg-dark-olive rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-text border border-screen  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-dark-olive rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-text border border-screen  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen hover:bg-olive-hover hover:text-text transition-colors"
         >
           01 HOME
         </a>
 
         <a
           href="#projects"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen  hover:bg-silver-hover hover:text-screen"
         >
           02 PROJECTS
         </a>
 
         <a
           href="#about"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen  hover:bg-silver-hover hover:text-screen"
         >
           03 ABOUT
         </a>
 
         <a
           href="#contact"
-          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen"
+          className="bg-anchor-bg rounded-sm p-3 text-sm xl:px-4 xl:py-7 xl:text-lg font-heading text-screen border border-dark-olive  outline-screen outline-offset-2 focus-visible:ring-2 focus-visible:ring-screen  hover:bg-silver-hover hover:text-screen"
         >
           04 CONTACT
         </a>

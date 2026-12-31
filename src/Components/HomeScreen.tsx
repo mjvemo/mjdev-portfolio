@@ -29,7 +29,7 @@ export function HomeScreen() {
               my React and TypeScript tour booking demo
             </p>
             <a
-              className="font-heading bg-highlight text-screen text-lg px-10 py-3 rounded-sm inline-block outline-highlight outline-offset-4 focus-visible:ring-2 focus-visible:ring-screen"
+              className="font-heading bg-highlight text-screen text-lg px-10 py-3 rounded-sm inline-block outline-highlight outline-offset-4 focus-visible:ring-2 focus-visible:ring-screen cursor-pointer hover:brightness-90 transition-colors"
               href="#projects"
             >
               VIEW MY WORK

@@ -68,7 +68,7 @@ export function Chessboard() {
               isLightSquare ? "bg-olive" : "bg-bg"
             } focus-visible:outline-2
 focus-visible:outline-white
-focus-visible:-outline-offset-2`}
+focus-visible:-outline-offset-2 cursor-pointer hover:brightness-110`}
             aria-label={`Square ${square + 1}: ${
               foundKeycap ? foundKeycap.label : "Empty"
             }`}
@@ -98,7 +98,7 @@ focus-visible:-outline-offset-2`}
       })}
       <button
         type="button"
-        className="col-span-8 mt-4 font-heading bg-highlight text-screen text-lg px-10 py-3 rounded-sm inline-block outline-highlight outline-offset-4 focus-visible:ring-2 focus-visible:ring-screen"
+        className="col-span-8 mt-4 font-heading bg-highlight text-screen text-lg px-10 py-3 rounded-sm inline-block outline-highlight outline-offset-4 focus-visible:ring-2 focus-visible:ring-screen cursor-pointer hover:brightness-90 transition-colors"
         onClick={handleResetBoard}
       >
         {" "}
